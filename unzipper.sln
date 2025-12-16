@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "unzipper", "unzipper.csproj", "{9CFFD964-94F8-26DE-6D33-8C0B6104F11B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CFFD964-94F8-26DE-6D33-8C0B6104F11B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CFFD964-94F8-26DE-6D33-8C0B6104F11B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CFFD964-94F8-26DE-6D33-8C0B6104F11B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CFFD964-94F8-26DE-6D33-8C0B6104F11B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61521AE6-5B10-437F-B0F9-8775262DB826}
+	EndGlobalSection
+EndGlobal
